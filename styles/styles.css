@@ -1,0 +1,66 @@
+
+      /* Lovable-inspired theme + manual improvement: larger hero spacing */
+      body {
+        margin: 0;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: #f5f7fa;
+        color: #111827;
+      }
+
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+        text-align: center;
+      }
+
+      .hero {
+        padding: 8rem 1rem 4rem; /* manual improvement: more top padding */
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero p {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+        color: #4b5563;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background 0.3s, color 0.3s;
+      }
+
+      .btn-primary {
+        background-color: #6366f1;
+        color: white;
+        margin-right: 1rem;
+      }
+
+      .btn-primary:hover {
+        background-color: #4f46e5;
+      }
+
+      .btn-ghost {
+        background-color: transparent;
+        border: 2px solid #6366f1;
+        color: #6366f1;
+      }
+
+      .btn-ghost:hover {
+        background-color: #6366f1;
+        color: white;
+      }
+
+      .subtitle {
+        color: #6b7280;
+        font-size: 1.125rem;
+        margin-bottom: 2rem;
+      }
